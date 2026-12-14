@@ -1,0 +1,21 @@
+.payment-receipt-backdrop { position: fixed; inset: 0; z-index: 1100; display: grid; place-items: center; padding: 20px; background: rgba(20,35,49,.42); }
+.payment-receipt-modal { position: relative; width: 430px; max-width: 100%; max-height: calc(100vh - 40px); overflow-y: auto; box-sizing: border-box; border-radius: 12px; background: #fff; padding: 24px 34px 22px; box-shadow: 0 22px 70px rgba(15,23,42,.22); text-align: center; }
+.payment-receipt-close { position: absolute; top: 12px; right: 14px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: #f1f4f5; color: #7b8791; font-size: 22px; line-height: 1; }
+.payment-receipt-brand { height: 48px; display: flex; align-items: center; justify-content: center; gap: 8px; color: #087e83; }
+.payment-receipt-brand-icon { width: 34px; height: 34px; display: grid; place-items: center; border: 2px solid #087e83; border-radius: 50%; font-weight: 800; }
+.payment-receipt-brand strong { font-size: 18px; }
+.payment-receipt-success { width: 58px; height: 58px; display: grid; place-items: center; margin: 8px auto 10px; border-radius: 50%; background: #12a4a4; color: #fff; font-size: 34px; font-weight: 700; box-shadow: 0 8px 20px rgba(18,164,164,.18); }
+.payment-receipt-modal h2 { margin: 0 0 16px; color: #25374a; font-size: 20px; }
+.payment-receipt-reference { display: grid; gap: 5px; padding: 12px 0; border-top: 1px solid #e7ecee; border-bottom: 1px solid #e7ecee; }
+.payment-receipt-reference strong { color: #25374a; font-size: 12px; }
+.payment-receipt-reference span { color: #718096; font-size: 10px; }
+.payment-receipt-details { display: grid; gap: 12px; margin: 16px 0; text-align: left; }
+.payment-receipt-details div { display: grid; grid-template-columns: 130px 1fr; gap: 10px; }
+.payment-receipt-details span { color: #718096; font-size: 11px; }
+.payment-receipt-details strong { color: #25374a; font-size: 12px; }
+.payment-receipt-status { color: #18755f !important; }
+.payment-receipt-total { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #e7ecee; border-bottom: 1px solid #e7ecee; padding: 14px 0; text-align: left; }
+.payment-receipt-total span { color: #718096; font-size: 11px; }
+.payment-receipt-total strong { color: #25374a; font-size: 22px; }
+.payment-receipt-confirm { width: 100%; height: 42px; margin-top: 16px; border: 0; border-radius: 7px; background: #087e83; color: #fff; font-size: 11px; font-weight: 800; }
+@media (max-width: 520px) { .payment-receipt-modal { padding: 20px 22px; } .payment-receipt-details div { grid-template-columns: 110px 1fr; } }

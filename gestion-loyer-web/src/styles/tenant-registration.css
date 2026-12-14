@@ -1,0 +1,342 @@
+/* Inscription administrateur d'un locataire */
+.tenant-registration-page {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  color: #405565;
+}
+
+.tenant-registration-header-row {
+  height: 22px;
+  display: flex;
+  align-items: center;
+}
+
+.tenant-registration-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #8a9ba5;
+  font-size: 10px;
+}
+
+.tenant-registration-separator {
+  color: #bcc8ce;
+}
+
+.tenant-registration-current {
+  color: #168d91;
+  font-weight: 700;
+}
+
+.tenant-registration-back-row {
+  margin: 18px 0 12px;
+}
+
+.tenant-registration-back {
+  border: 0;
+  background: transparent;
+  color: #168d91;
+  padding: 0;
+  font-size: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tenant-registration-back:hover {
+  text-decoration: underline;
+}
+
+.tenant-registration-title-block {
+  margin: 0 0 20px;
+}
+
+.tenant-registration-title-block h1 {
+  margin: 0;
+  color: #25374a;
+  font-size: 28px;
+  line-height: 1.15;
+}
+
+.tenant-registration-title-block p {
+  margin: 7px 0 0;
+  color: #92a0aa;
+  font-size: 11px;
+}
+
+.tenant-registration-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 0.78fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.tenant-registration-main {
+  display: grid;
+  gap: 18px;
+}
+
+.tenant-registration-form-card,
+.tenant-registration-side-card,
+.tenant-registration-access-card {
+  box-sizing: border-box;
+  border: 1px solid #dfe7ea;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.tenant-registration-form-card {
+  padding: 22px;
+}
+
+.tenant-registration-card-title {
+  margin-bottom: 18px;
+  color: #405565;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.tenant-registration-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.tenant-form-field {
+  display: grid;
+  gap: 7px;
+}
+
+.tenant-form-field-full {
+  grid-column: 1 / -1;
+}
+
+.tenant-form-field label {
+  color: #586a78;
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.tenant-form-field label span,
+.tenant-registration-required-note span {
+  color: #1d8f92;
+}
+
+.tenant-form-field input {
+  box-sizing: border-box;
+  width: 100%;
+  height: 44px;
+  border: 1px solid #dfe6e9;
+  border-radius: 7px;
+  background: #fff;
+  color: #334155;
+  padding: 0 12px;
+  font-size: 11px;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+.tenant-form-field input::placeholder {
+  color: #91a0aa;
+}
+
+.tenant-form-field input:focus {
+  border-color: #168d91;
+  box-shadow: 0 0 0 3px rgba(22, 141, 145, .08);
+}
+
+.tenant-registration-access-card {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 22px;
+}
+
+.tenant-registration-access-card h2 {
+  margin: 0 0 12px;
+  color: #405565;
+  font-size: 13px;
+}
+
+.tenant-registration-access-role {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #405565;
+  font-size: 11px;
+}
+
+.tenant-registration-access-role strong {
+  color: #168d91;
+}
+
+.tenant-registration-access-card > p {
+  max-width: 360px;
+  margin: 0;
+  color: #168d91;
+  font-size: 10px;
+  line-height: 1.55;
+  text-align: right;
+}
+
+.tenant-registration-side-card {
+  min-height: 390px;
+  padding: 22px;
+}
+
+.tenant-registration-steps {
+  list-style: none;
+  margin: 28px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 28px;
+}
+
+.tenant-registration-steps li {
+  display: grid;
+  grid-template-columns: 30px 1fr;
+  gap: 12px;
+  align-items: start;
+  position: relative;
+}
+
+.tenant-registration-steps li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  top: 32px;
+  bottom: -20px;
+  width: 1px;
+  background: #edf1f2;
+}
+
+.tenant-registration-steps li > span {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #168d91;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.tenant-registration-steps strong {
+  display: block;
+  margin: 2px 0 5px;
+  color: #405565;
+  font-size: 11px;
+}
+
+.tenant-registration-steps p {
+  margin: 0;
+  color: #92a0aa;
+  font-size: 10px;
+  line-height: 1.55;
+}
+
+.tenant-registration-alert {
+  margin-top: 14px;
+  border: 1px solid #edcaca;
+  border-radius: 7px;
+  background: #fff6f6;
+  color: #a64a4a;
+  padding: 10px 12px;
+  font-size: 10px;
+}
+
+.tenant-registration-actionrow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+.tenant-registration-required-note {
+  color: #92a0aa;
+  font-size: 9px;
+}
+
+.tenant-registration-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.tenant-btn-secondary,
+.tenant-btn-primary {
+  height: 44px;
+  border-radius: 7px;
+  padding: 0 22px;
+  font-size: 10px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.tenant-btn-secondary {
+  min-width: 100px;
+  border: 1px solid #dde6e9;
+  background: #fff;
+  color: #405565;
+}
+
+.tenant-btn-primary {
+  min-width: 230px;
+  border: 0;
+  background: #168d91;
+  color: #fff;
+}
+
+.tenant-btn-primary span {
+  margin-left: 8px;
+}
+
+.tenant-btn-primary:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+@media (max-width: 900px) {
+  .tenant-registration-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .tenant-registration-side-card {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  .tenant-registration-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tenant-form-field-full {
+    grid-column: auto;
+  }
+
+  .tenant-registration-access-card,
+  .tenant-registration-actionrow {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .tenant-registration-access-card > p {
+    text-align: left;
+  }
+
+  .tenant-registration-actions,
+  .tenant-btn-primary,
+  .tenant-btn-secondary {
+    width: 100%;
+  }
+
+  .tenant-registration-actions {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+  }
+}

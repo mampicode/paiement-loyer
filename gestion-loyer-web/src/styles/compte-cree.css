@@ -1,0 +1,206 @@
+.compte-cree-page {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  color: #25374a;
+}
+
+.compte-cree-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 24px;
+  font-size: 11px;
+  color: #718096;
+}
+
+.compte-cree-breadcrumb button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: #718096;
+}
+
+.compte-cree-breadcrumb strong {
+  color: #26384a;
+  font-weight: 700;
+}
+
+.compte-cree-heading {
+  margin: 12px 0 20px;
+}
+
+.compte-cree-back {
+  border: 0;
+  padding: 0;
+  margin-bottom: 12px;
+  background: transparent;
+  color: #168a86;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.compte-cree-heading h1 {
+  margin: 0;
+  color: #25374a;
+  font-size: 26px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.compte-cree-heading p {
+  margin: 9px 0 0;
+  color: #718096;
+  font-size: 12px;
+}
+
+.compte-cree-card {
+  width: min(540px, calc(100% - 32px));
+  min-height: 382px;
+  margin: 0 auto;
+  padding: 42px 48px 34px;
+  border: 1px solid #dfe7ea;
+  border-radius: 8px;
+  background: #fff;
+  box-sizing: border-box;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.02);
+}
+
+.compte-cree-success-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  margin-bottom: 22px;
+  padding: 0 16px;
+  border: 1px solid #e5eee9;
+  border-radius: 999px;
+  background: #edf8f3;
+  color: #16866e;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.compte-cree-card h2 {
+  margin: 0 0 18px;
+  color: #25374a;
+  font-size: 20px;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.compte-cree-email-label {
+  margin: 0 0 7px;
+  color: #718096;
+  font-size: 11px;
+}
+
+.compte-cree-email {
+  display: block;
+  color: #25374a;
+  font-size: 15px;
+}
+
+.compte-cree-profile {
+  min-height: 74px;
+  margin-top: 20px;
+  padding: 16px 18px;
+  border: 1px solid #edf1f2;
+  border-radius: 8px;
+  background: #fbfcfc;
+  box-sizing: border-box;
+}
+
+.compte-cree-profile strong {
+  color: #25374a;
+  font-size: 12px;
+}
+
+.compte-cree-profile p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 9px 0 0;
+  color: #718096;
+  font-size: 10px;
+}
+
+.compte-cree-profile p span {
+  color: #9aa6af;
+}
+
+.compte-cree-help {
+  margin: 18px 0 20px;
+  color: #718096;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.compte-cree-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.compte-cree-actions button {
+  height: 42px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.compte-cree-secondary {
+  border: 1px solid #dfe6e9;
+  background: #fff;
+  color: #2f3f4e;
+}
+
+.compte-cree-primary {
+  border: 0;
+  background: #087e83;
+  color: #fff;
+}
+
+.compte-cree-primary span {
+  margin-left: 7px;
+}
+
+.compte-cree-resend {
+  display: block;
+  width: 390px;
+  max-width: calc(100% - 32px);
+  height: 48px;
+  margin: 24px auto 10px;
+  border: 1px solid #dfe6e9;
+  border-radius: 6px;
+  background: #fff;
+  color: #25374a;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.compte-cree-resend:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.compte-cree-footnote {
+  margin: 0;
+  text-align: center;
+  color: #718096;
+  font-size: 9px;
+}
+
+@media (max-width: 700px) {
+  .compte-cree-card {
+    width: 100%;
+    padding: 28px 24px;
+  }
+
+  .compte-cree-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .compte-cree-heading h1 {
+    font-size: 22px;
+  }
+}

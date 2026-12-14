@@ -1,0 +1,242 @@
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --dark-bg: #111c22;
+  --dark-bg-soft: #18262c;
+  --dark-panel: #203039;
+  --dark-panel-2: #263840;
+  --dark-border: #3a515b;
+  --dark-text: #edf5f6;
+  --dark-muted: #aabcc3;
+  --dark-accent: #63c9c5;
+}
+
+:root[data-theme="dark"] html,
+:root[data-theme="dark"] body,
+:root[data-theme="dark"] #root,
+:root[data-theme="dark"] .app-layout,
+:root[data-theme="dark"] .main-shell,
+:root[data-theme="dark"] .page-content,
+:root[data-theme="dark"] .auth-page,
+:root[data-theme="dark"] .register-page,
+:root[data-theme="dark"] .forgot-password-page,
+:root[data-theme="dark"] .verification-page,
+:root[data-theme="dark"] .new-password-page,
+:root[data-theme="dark"] .account-created-page,
+:root[data-theme="dark"] .tenant-registration-page {
+  background: var(--dark-bg) !important;
+  color: var(--dark-text);
+}
+
+:root[data-theme="dark"] .topbar,
+:root[data-theme="dark"] .auth-panel,
+:root[data-theme="dark"] .register-panel,
+:root[data-theme="dark"] .forgot-password-panel,
+:root[data-theme="dark"] .verification-panel,
+:root[data-theme="dark"] .new-password-panel,
+:root[data-theme="dark"] .account-created-panel,
+:root[data-theme="dark"] .tenant-registration-panel,
+:root[data-theme="dark"] .auth-shell,
+:root[data-theme="dark"] .register-shell,
+:root[data-theme="dark"] .forgot-password-shell,
+:root[data-theme="dark"] .verification-shell,
+:root[data-theme="dark"] .new-password-shell,
+:root[data-theme="dark"] .account-created-shell,
+:root[data-theme="dark"] .tenant-registration-shell {
+  background: var(--dark-bg) !important;
+  color: var(--dark-text);
+  border-color: var(--dark-border) !important;
+}
+
+:root[data-theme="dark"] .panel,
+:root[data-theme="dark"] .metric-card,
+:root[data-theme="dark"] .payments-summary-card,
+:root[data-theme="dark"] .impaye-summary-card,
+:root[data-theme="dark"] .user-summary-card,
+:root[data-theme="dark"] .report-metric-card,
+:root[data-theme="dark"] .foyer-card,
+:root[data-theme="dark"] .foyers-page-panel,
+:root[data-theme="dark"] .lots-table-card,
+:root[data-theme="dark"] .foyer-form-card,
+:root[data-theme="dark"] .side-panel-box,
+:root[data-theme="dark"] .contract-form-section,
+:root[data-theme="dark"] .contract-summary-panel,
+:root[data-theme="dark"] .lots-modal,
+:root[data-theme="dark"] .payments-modal,
+:root[data-theme="dark"] .locataire-contrat-modal,
+:root[data-theme="dark"] .payment-receipt-modal,
+:root[data-theme="dark"] .reclamation-list-panel,
+:root[data-theme="dark"] .reclamation-detail-panel,
+:root[data-theme="dark"] .locataire-reclamation-feature,
+:root[data-theme="dark"] .locataire-reclamation-history,
+:root[data-theme="dark"] .locataire-reclamation-form-card,
+:root[data-theme="dark"] .locataire-reclamation-help,
+:root[data-theme="dark"] .locataire-payment-table-card,
+:root[data-theme="dark"] .locataire-contract-main,
+:root[data-theme="dark"] .locataire-contract-sidebar,
+:root[data-theme="dark"] .locataire-declaration-form,
+:root[data-theme="dark"] .locataire-declaration-summary,
+:root[data-theme="dark"] .locataire-paiements-table-card,
+:root[data-theme="dark"] .akany-chatbot-panel,
+:root[data-theme="dark"] .akany-chatbot-header,
+:root[data-theme="dark"] .akany-chatbot-form,
+:root[data-theme="dark"] .notification-popover,
+:root[data-theme="dark"] .topbar-popover {
+  background: var(--dark-panel) !important;
+  color: var(--dark-text);
+  border-color: var(--dark-border) !important;
+  box-shadow: 0 14px 38px rgba(0, 0, 0, .22);
+}
+
+:root[data-theme="dark"] [class*="-table-card"],
+:root[data-theme="dark"] [class*="-table-panel"],
+:root[data-theme="dark"] [class*="-table-wrapper"] {
+  background: var(--dark-panel) !important;
+  border-color: var(--dark-border) !important;
+}
+
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] h2,
+:root[data-theme="dark"] h3,
+:root[data-theme="dark"] strong,
+:root[data-theme="dark"] th,
+:root[data-theme="dark"] td,
+:root[data-theme="dark"] label,
+:root[data-theme="dark"] .topbar-breadcrumb strong,
+:root[data-theme="dark"] .user-name,
+:root[data-theme="dark"] .metric-value,
+:root[data-theme="dark"] .login-title,
+:root[data-theme="dark"] .register-title,
+:root[data-theme="dark"] .forgot-password-title,
+:root[data-theme="dark"] .verification-title,
+:root[data-theme="dark"] .new-password-title,
+:root[data-theme="dark"] .account-created-title,
+:root[data-theme="dark"] .tenant-registration-title {
+  color: var(--dark-text) !important;
+}
+
+:root[data-theme="dark"] p,
+:root[data-theme="dark"] small,
+:root[data-theme="dark"] span,
+:root[data-theme="dark"] li,
+:root[data-theme="dark"] time,
+:root[data-theme="dark"] .topbar-breadcrumb,
+:root[data-theme="dark"] .user-meta small,
+:root[data-theme="dark"] .metric-label,
+:root[data-theme="dark"] .metric-foot,
+:root[data-theme="dark"] .login-subtitle,
+:root[data-theme="dark"] .register-subtitle,
+:root[data-theme="dark"] .forgot-password-subtitle,
+:root[data-theme="dark"] .verification-subtitle,
+:root[data-theme="dark"] .new-password-subtitle,
+:root[data-theme="dark"] .account-created-subtitle,
+:root[data-theme="dark"] .tenant-registration-subtitle {
+  color: var(--dark-muted) !important;
+}
+
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select,
+:root[data-theme="dark"] textarea,
+:root[data-theme="dark"] .input,
+:root[data-theme="dark"] .register-input,
+:root[data-theme="dark"] .verification-digit,
+:root[data-theme="dark"] .forgot-password-input,
+:root[data-theme="dark"] .new-password-wrap input,
+:root[data-theme="dark"] .tenant-registration-input,
+:root[data-theme="dark"] .foyer-input,
+:root[data-theme="dark"] .contract-input,
+:root[data-theme="dark"] .payment-input,
+:root[data-theme="dark"] .lots-search,
+:root[data-theme="dark"] .lots-form input,
+:root[data-theme="dark"] .lots-form select,
+:root[data-theme="dark"] .locataire-reclamation-form-grid input,
+:root[data-theme="dark"] .locataire-reclamation-form-grid select,
+:root[data-theme="dark"] .locataire-reclamation-form-grid textarea,
+:root[data-theme="dark"] .akany-chatbot-form input {
+  background: var(--dark-bg-soft) !important;
+  color: var(--dark-text) !important;
+  border-color: var(--dark-border) !important;
+}
+
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder,
+:root[data-theme="dark"] .input::placeholder,
+:root[data-theme="dark"] .register-input::placeholder {
+  color: #8299a2 !important;
+}
+
+:root[data-theme="dark"] table,
+:root[data-theme="dark"] thead,
+:root[data-theme="dark"] tbody,
+:root[data-theme="dark"] tr,
+:root[data-theme="dark"] th,
+:root[data-theme="dark"] td {
+  background-color: transparent !important;
+  border-color: var(--dark-border) !important;
+}
+
+:root[data-theme="dark"] thead th,
+:root[data-theme="dark"] .lots-table th {
+  background: var(--dark-bg-soft) !important;
+}
+
+:root[data-theme="dark"] .icon-button,
+:root[data-theme="dark"] .user-chip,
+:root[data-theme="dark"] .mini-select,
+:root[data-theme="dark"] .role-btn,
+:root[data-theme="dark"] .view-toggle,
+:root[data-theme="dark"] .view-toggle-btn,
+:root[data-theme="dark"] .pagination-arrow,
+:root[data-theme="dark"] .page-number,
+:root[data-theme="dark"] .locataire-contrat-switcher,
+:root[data-theme="dark"] .locataire-contrat-options button,
+:root[data-theme="dark"] .lots-modal-header button,
+:root[data-theme="dark"] .payment-receipt-close,
+:root[data-theme="dark"] .akany-chatbot-header button {
+  background: var(--dark-panel-2) !important;
+  color: var(--dark-text) !important;
+  border-color: var(--dark-border) !important;
+}
+
+:root[data-theme="dark"] .role-btn.active,
+:root[data-theme="dark"] .view-toggle-btn.active,
+:root[data-theme="dark"] .locataire-contrat-options button.selected {
+  background: #2b4549 !important;
+  color: var(--dark-accent) !important;
+}
+
+:root[data-theme="dark"] .lots-modal-backdrop,
+:root[data-theme="dark"] .payments-modal-backdrop,
+:root[data-theme="dark"] .locataire-contrat-modal-backdrop,
+:root[data-theme="dark"] .payment-receipt-backdrop,
+:root[data-theme="dark"] [class*="modal-backdrop"] {
+  background: rgba(3, 10, 13, .72) !important;
+}
+
+:root[data-theme="dark"] .akany-chatbot-messages,
+:root[data-theme="dark"] .akany-chatbot-message.assistant {
+  background: var(--dark-bg-soft) !important;
+  color: var(--dark-text) !important;
+  border-color: var(--dark-border) !important;
+}
+
+:root[data-theme="dark"] .topbar-popover a,
+:root[data-theme="dark"] .popover-links a,
+:root[data-theme="dark"] .notification-popover button,
+:root[data-theme="dark"] .text-link,
+:root[data-theme="dark"] .link-btn,
+:root[data-theme="dark"] .back-link,
+:root[data-theme="dark"] .foyer-detail-link {
+  color: var(--dark-accent) !important;
+}
+
+:root[data-theme="dark"] ::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+:root[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: var(--dark-bg);
+}
+:root[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #45616b;
+  border-radius: 8px;
+}

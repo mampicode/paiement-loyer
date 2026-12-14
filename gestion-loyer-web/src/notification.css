@@ -1,0 +1,20 @@
+/* Badge rouge des nouvelles notifications */
+.notification-dot {
+  position: absolute !important;
+  width: 11px !important;
+  height: 11px !important;
+  min-width: 11px !important;
+  background: #ef4444 !important;
+  color: transparent !important;
+  border: 2px solid #f3f3f3 !important;
+  border-radius: 50% !important;
+  right: 5px !important;
+  top: 4px !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, .14);
+  animation: notification-pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes notification-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.14); }
+}

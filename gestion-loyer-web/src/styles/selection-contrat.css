@@ -1,0 +1,20 @@
+.locataire-contrat-switcher { min-width: 210px; max-width: 260px; height: 44px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 8px; border: 1px solid #dfe7ea; border-radius: 8px; background: #fff; color: #405565; padding: 5px 10px; text-align: left; }
+.locataire-contrat-switcher span { grid-row: 1 / 3; align-self: center; color: #168d91; font-size: 9px; font-weight: 800; text-transform: uppercase; }
+.locataire-contrat-switcher strong { max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 10px; }
+.locataire-contrat-switcher i { grid-row: 1 / 3; font-style: normal; color: #718096; }
+.locataire-contrat-modal-backdrop { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 24px; background: rgba(20,35,49,.48); }
+.locataire-contrat-modal { width: 520px; max-width: 100%; box-sizing: border-box; border-radius: 12px; background: #fff; padding: 28px; box-shadow: 0 20px 60px rgba(15,23,42,.22); }
+.locataire-contrat-modal > p { margin: 0 0 10px; color: #168d91; font-size: 9px; letter-spacing: .1em; font-weight: 800; }
+.locataire-contrat-modal h2 { margin: 0 0 8px; color: #25374a; font-size: 22px; }
+.locataire-contrat-modal > span { color: #718096; font-size: 11px; }
+.locataire-contrat-options { display: grid; gap: 10px; margin: 20px 0; }
+.locataire-contrat-options button { position: relative; min-height: 82px; display: grid; grid-template-columns: 1fr auto; align-items: center; border: 1px solid #dfe7ea; border-radius: 9px; background: #fff; color: #405565; padding: 14px 44px 14px 16px; text-align: left; }
+.locataire-contrat-options button.selected { border-color: #188f91; background: #f1f8f7; box-shadow: 0 0 0 2px rgba(24,143,145,.08); }
+.locataire-contrat-options button div { display: grid; gap: 5px; }
+.locataire-contrat-options button strong { font-size: 13px; }
+.locataire-contrat-options button span { color: #718096; font-size: 11px; }
+.locataire-contrat-options button small { grid-column: 1 / -1; color: #91a0aa; font-size: 9px; }
+.locataire-contrat-options button b { position: absolute; right: 16px; top: 50%; transform: translateY(-50%); width: 24px; height: 24px; display: grid; place-items: center; border-radius: 50%; background: #188f91; color: #fff; }
+.locataire-contrat-confirm { width: 100%; height: 44px; border: 0; border-radius: 7px; background: #188f91; color: #fff; font-weight: 800; }
+.locataire-contrat-confirm span { margin-left: 7px; }
+@media (max-width: 760px) { .locataire-contrat-switcher { max-width: 180px; min-width: 180px; } .locataire-contrat-modal { padding: 20px; } }

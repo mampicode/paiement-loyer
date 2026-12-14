@@ -1,0 +1,137 @@
+/* Adaptations globales responsive pour toutes les pages */
+@media (max-width: 980px) {
+  html, body { overflow-x: hidden; }
+  .app-layout { flex-direction: column; }
+  .sidebar {
+    width: 100%; min-height: auto; padding: 10px 12px 8px;
+    border-right: 0; border-bottom: 1px solid rgba(255,255,255,.1); position: relative;
+  }
+  .sidebar-header { display:flex; align-items:center; justify-content:space-between; padding:2px 4px 8px; }
+  .sidebar-brand { margin-bottom:0; min-height:42px; }
+  .sidebar-brand-mark { width:38px; height:38px; }
+  .sidebar-brand-text { font-size:1.45rem; }
+  .sidebar-role { font-size:.64rem; white-space:nowrap; }
+  .sidebar-menu { flex:none; flex-direction:row; gap:6px; margin-top:8px; overflow-x:auto; padding-bottom:4px; }
+  .sidebar-item { flex:0 0 auto; min-height:40px; gap:8px; padding:8px 10px; white-space:nowrap; font-size:.86rem; }
+  .sidebar-footer { padding-top:8px; margin-top:6px; border-top:1px solid rgba(255,255,255,.08); flex-direction:row; gap:8px; }
+  .sidebar-utility { width:auto; flex:1; justify-content:center; }
+  .main-shell { width:100%; }
+  .topbar { height:64px; padding:0 16px; }
+  .topbar-actions { gap:8px; }
+  .page-content { padding:20px 16px 16px; }
+
+  .metric-grid,
+  .payments-summary-grid,
+  .impayes-summary-grid,
+  .users-summary-grid,
+  .reports-metrics-grid,
+  .foyers-card-grid,
+  .dashboard-lower-grid,
+  .reports-panels-grid,
+  .reclamations-main-layout,
+  .payment-form-shell,
+  .foyer-form-main-layout,
+  .locataire-dashboard-grid,
+  .locataire-contract-layout,
+  .locataire-declaration-layout,
+  .locataire-reclamation-form-layout,
+  .contract-form-layout,
+  .contract-inline-fields,
+  .lots-form-grid { grid-template-columns:1fr !important; }
+
+  .contracts-toolbar,
+  .payments-toolbar,
+  .impayes-toolbar,
+  .users-toolbar,
+  .lots-toolbar,
+  .foyers-toolbar { grid-template-columns:1fr 1fr; }
+  .contracts-search { grid-column:1/-1; }
+
+  [class*="table-card"],
+  [class*="table-panel"] { overflow-x:auto; }
+  table { min-width:680px; }
+
+  [class*="modal-backdrop"],
+  [class*="-modal-backdrop"] { padding:12px; }
+  [class*="modal"],
+  [class*="-modal"] { max-height:calc(100vh - 24px); overflow-y:auto; }
+
+  .auth-shell, .register-shell, .forgot-password-shell, .verification-shell,
+  .new-password-shell, .account-created-shell, .tenant-registration-shell { grid-template-columns:1fr; }
+  .auth-visual, .register-visual, .forgot-password-visual, .verification-visual,
+  .new-password-visual, .account-created-visual, .tenant-registration-visual { min-height:260px; }
+  .auth-panel, .register-panel, .forgot-password-panel, .verification-panel,
+  .new-password-panel, .account-created-panel, .tenant-registration-panel { min-height:auto; }
+}
+
+@media (max-width:640px) {
+  .sidebar { padding:8px 8px 6px; }
+  .sidebar-header { padding:2px 2px 6px; }
+  .sidebar-brand-mark { width:34px; height:34px; }
+  .sidebar-brand-text { font-size:1.2rem; }
+  .sidebar-role { display:none; }
+  .sidebar-item { min-height:38px; font-size:.78rem; padding-inline:9px; }
+  .sidebar-footer { display:flex; }
+  .sidebar-utility { width:44px; min-width:44px; flex:0 0 44px; height:38px; padding:0; font-size:0; }
+  .sidebar-utility .utility-icon { width:auto; font-size:1.05rem; }
+
+  .topbar { height:58px; padding:0 10px; }
+  .topbar-breadcrumb { min-width:0; font-size:.78rem; }
+  .topbar-breadcrumb > span:first-child,
+  .topbar-breadcrumb .breadcrumb-separator { display:none; }
+  .topbar-breadcrumb strong { max-width:180px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .topbar-actions { gap:5px; }
+  .icon-button { width:34px; height:34px; }
+  .user-meta { display:none; }
+  .user-chip { padding:4px; }
+  .locataire-contrat-switcher { max-width:150px; min-width:0; }
+  .locataire-contrat-switcher strong { max-width:120px; }
+
+  .page-content { padding:14px 10px 20px; }
+  [class*="-header"], [class*="-heading"] { align-items:flex-start; flex-wrap:wrap; gap:10px; }
+  [class*="-metrics"], [class*="-summary-grid"], [class*="-toolbar"],
+  [class*="-grid"], [class*="-layout"], [class*="-fields"], [class*="-inline-fields"] {
+    grid-template-columns:1fr !important;
+  }
+
+  [class*="-card"], [class*="-panel"], [class*="-section"] { min-width:0; }
+  input, select, textarea, button { max-width:100%; }
+
+  .payments-header, .impayes-header, .reclamations-header-row, .users-header-row,
+  .reports-header-row, .lots-header, .contracts-header,
+  .dashboard-header-row, .foyers-header-row { width:100%; }
+
+  .auth-visual, .register-visual, .forgot-password-visual, .verification-visual,
+  .new-password-visual, .account-created-visual, .tenant-registration-visual {
+    min-height:210px; padding:18px 18px 16px;
+  }
+  .auth-panel, .register-panel, .forgot-password-panel, .verification-panel,
+  .new-password-panel, .account-created-panel, .tenant-registration-panel {
+    padding:26px 16px 32px;
+  }
+  .auth-visual-copy h1, .register-visual-copy h1, .forgot-password-visual-copy h1,
+  .verification-visual-copy h1, .new-password-visual-copy h1,
+  .account-created-visual-copy h1, .tenant-registration-visual-copy h1 { font-size:2.2rem; }
+  .auth-summary, .register-summary, .forgot-password-summary, .verification-summary,
+  .new-password-summary, .account-created-summary, .tenant-registration-summary,
+  .auth-footer-block, .register-footer, .forgot-password-footer, .verification-footer,
+  .new-password-footer, .account-created-footer, .tenant-registration-footer { display:none; }
+  .login-card, .register-card, .forgot-password-card, .verification-card,
+  .new-password-card, .account-created-card, .tenant-registration-card { width:100%; margin-top:0; }
+  .login-title, .register-title, .forgot-password-title, .verification-title,
+  .new-password-title, .account-created-title, .tenant-registration-title { font-size:2rem; }
+
+  .role-toggle { grid-template-columns:1fr 1fr; }
+  .lots-modal, .payments-modal, .locataire-contrat-modal,
+  .payment-receipt-modal, [class*="-modal"] { width:calc(100vw - 20px); max-width:calc(100vw - 20px); }
+  .lots-modal-actions, .modal-actions, [class*="-action-row"] { width:100%; justify-content:stretch; }
+  .lots-modal-actions button, .modal-actions button, [class*="-action-row"] button { flex:1; }
+}
+
+@media (max-width:420px) {
+  .sidebar-brand-text { display:none; }
+  .topbar-actions .icon-button:first-child { display:none; }
+  .locataire-contrat-switcher { display:none; }
+  .role-toggle { grid-template-columns:1fr; }
+  .topbar-breadcrumb strong { max-width:140px; }
+}

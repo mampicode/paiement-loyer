@@ -1,0 +1,36 @@
+/* Icônes des boutons d’actions principales */
+.payments-primary-btn,
+.invite-btn,
+.foyer-primary-btn,
+.contracts-primary,
+.lots-primary,
+.locataire-declare-button,
+.locataire-reclamations-heading > button,
+.foyer-lot-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.payments-primary-btn svg,
+.invite-btn svg,
+.foyer-primary-btn svg,
+.contracts-primary svg,
+.lots-primary svg,
+.locataire-declare-button svg,
+.locataire-reclamations-heading > button svg,
+.foyer-lot-button svg {
+  flex: 0 0 auto;
+}
+
+.payments-primary-btn span,
+.invite-btn span,
+.foyer-primary-btn span,
+.contracts-primary span,
+.lots-primary span,
+.locataire-declare-button span,
+.locataire-reclamations-heading > button span,
+.foyer-lot-button span {
+  line-height: 1;
+}
